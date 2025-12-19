@@ -1,0 +1,16 @@
+# --- SQL-PYTHON PROJESİ ---
+
+# Python gereksizleri
+__pycache__/
+*.pyc
+
+# Sanal ortam klasörleri
+.venv/
+env/
+venv/
+
+# Mac sistem dosyası
+.DS_Store
+
+# VS Code ayarları
+.vscode/
